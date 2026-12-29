@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Casa Achada</title>
+<meta name="description" content="Achadinhos pra casa que resolvem. Digite o número do vídeo e vá direto para o produto.">
+<meta name="theme-color" content="#FFD60A">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Rubik:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="topo">
+  <h1 class="marca" id="marca">Casa Achada</h1>
+  <p class="sub" id="sub">Achadinhos pra casa que resolvem.</p>
+</header>
+
+<div class="barra" id="barra">
+  <label class="busca" for="busca">
+    <span class="lupa" aria-hidden="true">🔍</span>
+    <input id="busca" type="search" placeholder="Nº do vídeo ou nome do produto" autocomplete="off" enterkeyhint="search">
+  </label>
+  <div class="atalhos" id="atalhos" aria-label="Números dos vídeos mais recentes"></div>
+</div>
+
+<main>
+  <section class="chamado" id="chamado" hidden aria-live="polite"></section>
+
+  <section class="destaque" id="destaque" aria-label="Último vídeo"></section>
+
+  <section class="lista" aria-label="Todos os produtos">
+    <h2 class="titulo-lista">Todos os achados</h2>
+    <div class="chips" id="chips" role="tablist" aria-label="Categorias"></div>
+    <p class="vazio" id="vazio" hidden>Nada com esse nome. Tente outra palavra ou o número que aparece no fim do vídeo.</p>
+    <div class="grade" id="grade"></div>
+    <button type="button" class="sorte-grande" id="sorteGrande">🎲 Me surpreenda com um achado</button>
+  </section>
+</main>
+
+<footer class="rodape">
+  <p>Os botões levam para a Shopee por links de afiliado: posso ganhar uma comissão, sem custo extra para você.</p>
+  <p>Preços conferidos na data mostrada em cada produto e podem mudar na Shopee. Imagens dos vídeos podem ser ilustrativas (geradas por IA a partir da foto do anúncio).</p>
+</footer>
+
+<script src="dados.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
